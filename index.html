@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SEVA-LINK — Civic Assistance Coordination Network across India. One Need. The Right Help. No Dead End." />
+    <title>SEVA-LINK — One Need. The Right Help. No Dead End.</title>
+    <script>
+      // If opened directly from the local file system (file:// protocol),
+      // seamlessly forward to the compiled standalone application in dist/index.html
+      if (window.location.protocol === 'file:') {
+        window.location.replace('./dist/index.html');
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <div id="file-protocol-fallback" style="display: none; font-family: system-ui, -apple-system, sans-serif; padding: 2.5rem; max-width: 580px; margin: 40px auto; background: #F7F8F4; border-radius: 16px; border: 1px solid #C4CEC7; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.06);">
+        <h2 style="color: #173B2E; margin-bottom: 0.5rem; font-size: 1.5rem;">SEVA-LINK</h2>
+        <p style="color: #6B776F; margin-bottom: 1.5rem; font-size: 0.95rem; line-height: 1.5;">
+          You opened the source index file. Please launch the compiled application:
+        </p>
+        <a href="./dist/index.html" style="display: inline-block; background: #173B2E; color: #ffffff; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 1rem;">
+          Launch SEVA-LINK Application &rarr;
+        </a>
+      </div>
+      <script>
+        if (window.location.protocol === 'file:') {
+          setTimeout(function() {
+            var fb = document.getElementById('file-protocol-fallback');
+            if (fb) fb.style.display = 'block';
+          }, 300);
+        }
+      </script>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
